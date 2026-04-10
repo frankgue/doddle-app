@@ -217,3 +217,4 @@ Naser Elziadna
 
 This application is released under GNU GPLv3 (see [LICENSE](LICENSE)).
 Some of the used libraries are released under different licenses.
+# doddle-app
